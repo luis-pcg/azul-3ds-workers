@@ -1,0 +1,43 @@
+2026-06-09 19:41:35,610 11 INFO azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 11: sesión 3DS creada secure_id=b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,675 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,675 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,689 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,690 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,704 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,704 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,719 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,719 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,733 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,733 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,746 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,747 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,760 12 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,760 12 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 12: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,773 12 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:35,774 12 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 12: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,468 12 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,468 12 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 12: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,517 12 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,517 12 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 12: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,561 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,561 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,597 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,597 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,643 13 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,643 13 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 13: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,679 13 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,680 13 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 13: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,714 13 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,714 13 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 13: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,748 13 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,748 13 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 13: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,783 13 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,783 13 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 13: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,818 12 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,818 12 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 12: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,851 10 ERROR azul_repro pyazul.services.secure: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:41:46,851 10 ERROR azul_repro odoo.addons.azul_mw_repro.controllers.main: [azul_repro] PID 10: BUG REPRODUCIDO: 3DS challenge processing failed: No session data found for session_id: b804e672-5590-4fb1-9701-df7378818cbd 
+2026-06-09 19:28:02,092 10 INFO azul_repro odoo.service.server: Worker WorkerHTTP (10) alive 
+2026-06-09 19:28:02,093 11 INFO azul_repro odoo.service.server: Worker WorkerHTTP (11) alive 
+2026-06-09 19:28:02,093 12 INFO azul_repro odoo.service.server: Worker WorkerHTTP (12) alive 
+2026-06-09 19:28:02,094 13 INFO azul_repro odoo.service.server: Worker WorkerHTTP (13) alive 

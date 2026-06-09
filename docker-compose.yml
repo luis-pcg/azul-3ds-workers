@@ -1,0 +1,36 @@
+services:
+  odoo:
+    container_name: azul_3ds_repro
+    image: dev_env_odoo_pro-17-odoo:latest
+    user: odoo
+    entrypoint: []
+    command:
+      - /usr/bin/odoo
+      - -d
+      - azul_repro
+      - -i
+      - azul_mw_repro
+      - --workers=4
+      - --max-cron-threads=0
+      - --db_host=odoo-db
+      - --db_port=5432
+      - --db_user=odoo
+      - --db_password=odoo_password
+      - --db-filter=^azul_repro$
+      - --addons-path=/usr/lib/python3/dist-packages/odoo/addons,/mnt/extra-addons
+      - --data-dir=/var/lib/odoo
+      - --log-level=info
+    ports:
+      - "8095:8069"
+    volumes:
+      - ./addons:/mnt/extra-addons:delegated
+      - azul_repro_data:/var/lib/odoo
+    networks:
+      - odoo_shared_network
+
+volumes:
+  azul_repro_data:
+
+networks:
+  odoo_shared_network:
+    external: true
